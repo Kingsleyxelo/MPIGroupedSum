@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="MPIGroupedSum/MPIGroupedSum.vcxproj" Id="211020a4-b039-4a17-ad3d-d9f2114e316f" />
+</Solution>
